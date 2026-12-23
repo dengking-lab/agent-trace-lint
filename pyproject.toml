@@ -1,0 +1,16 @@
+[project]
+name = "agent-trace-lint"
+version = "0.1.0"
+description = "Zero-dependency post-execution auditor for AI agent JSONL traces: secret leaks, indirect prompt injection, retry loops, truncated JSON, and latency/token spikes."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "dengking-lab" }]
+dependencies = []
+
+[project.scripts]
+agent-trace-lint = "agent_trace_lint.cli:main"
+
+[project.urls]
+Homepage = "https://dengking-lab.github.io/agent-trace-lint/"
+Repository = "https://github.com/dengking-lab/agent-trace-lint"
